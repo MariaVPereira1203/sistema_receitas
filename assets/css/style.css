@@ -1,10 +1,12 @@
+@import url(root.css);
+
 * {
     box-sizing: border-box;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 header {
-    background-color: #4B1F2A;
+    background-color: var(--cor-principal);
     padding: 9px;
 }
 
@@ -40,7 +42,13 @@ h1 {
     text-transform: uppercase;
     font-size: 40px;
     letter-spacing: 2, 5px;
+}
 
+#titulo {
+    background-image: url(../img/chocolate-banner.jpg);
+    height: 30vh;
+    margin-bottom: 15px;
+    background-repeat: no-repeat;
 }
 
 li {
@@ -88,7 +96,7 @@ iframe {
 }
 
 footer {
-    background-color: #3D1B24;
+    background-color: var(--cor-principal);
     padding: 15px;
     text-align: center;
     color: #FFF8F0;
@@ -99,7 +107,7 @@ footer {
 /* css da página index */
 figure {
     text-align: center;
-    background-color: #3D1B24;
+    background-color: var(--cor-principal);
     color: #FFF8F0;
     font-weight: bold;
 
