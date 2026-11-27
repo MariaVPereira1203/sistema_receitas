@@ -29,6 +29,7 @@ main {
     padding: 0 10px;
     padding-bottom: 8px;
     margin-bottom: 10px;
+    margin-top: 15px;
 }
 
 body {
@@ -37,18 +38,25 @@ body {
 }
 
 h1 {
-    color: #5A2633;
+    color: #D8C3A5;
     text-align: center;
     text-transform: uppercase;
     font-size: 40px;
     letter-spacing: 2, 5px;
+    width: 100%;
 }
 
-#titulo {
-    background-image: url(../img/chocolate-banner.jpg);
-    height: 30vh;
+#titulo-chocolate {
+    background-image: url(../img/banner-chocolate.jpg);
+    height: 20vh;
     margin-bottom: 15px;
     background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    
 }
 
 li {
