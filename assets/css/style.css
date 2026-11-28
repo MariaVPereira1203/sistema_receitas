@@ -30,6 +30,7 @@ main {
     padding-bottom: 8px;
     margin-bottom: 10px;
     margin-top: 15px;
+    padding-top: 10px;
 }
 
 body {
@@ -56,8 +57,47 @@ h1 {
     align-items: center;
     display: flex;
     justify-content: center;
-    
+
 }
+
+#titulo-banana {
+    background-image: url(../img/banner-banana.jpg);
+    height: 20vh;
+    margin-bottom: 15px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+
+}
+#titulo-laranja {
+    background-image: url(../img/banner-laranja.jpg);
+    height: 20vh;
+    margin-bottom: 15px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+
+}
+
+#titulo-brownie {
+    background-image: url(../img/banner-brownie.jpg);
+    height: 20vh;
+    margin-bottom: 15px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+
+}
+
 
 li {
     margin-bottom: 10px;
