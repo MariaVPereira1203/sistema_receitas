@@ -8,6 +8,9 @@
 
     <title>Bolo de chocolate</title>
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.arrows.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.dots.css" />
 
 </head>
 
@@ -50,10 +53,19 @@
         <section id="midias">
             <img src="assets/img/bolinho.jpg" alt="Foto bolo de chocolate">
 
+            <div class="f-carousel" id="myCarousel">
+                <div class="f-carousel__slide"><img src="assets/img/bolinho.jpg"></div>
+                <div class="f-carousel__slide"><img src="assets/img/bolo_banana.jpg"></div>
+                <div class="f-carousel__slide"><img src="assets/img/bolo-de-laranja.jpg"></div>
+                <div class="f-carousel__slide"><img src="assets/img/brownie.jpg"></div>
+            
+            </div>
+
             <iframe src="https://www.youtube.com/embed/QFMxJWh3mqE"
                 title="BOLO DE CHOCOLATE RÁPIDO E FÁCIL | Massa FOFA e MOLHADINHA" frameborder="0"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
         </section>
         <section id="ingredientes">
             <h2>Ingredientes</h2>
@@ -86,6 +98,17 @@
     <footer>
         <p>Receita de bolo de chocolate - Todos os direitos reservados &copy; </p>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.arrows.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.dots.umd.js"></script>
+    <script>
+        Carousel(document.getElementById("myCarousel"), {
+            // Your custom options
+        }, {
+            Arrows,
+            Dots
+        }).init();
+    </script>
 </body>
 
 </html>
